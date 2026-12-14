@@ -24,12 +24,12 @@ Skill ini ialah folder Markdown + template. Clone repo ini ke folder skills
 ejen anda, contohnya:
 
 ```bash
-git clone https://github.com/<username>/kyle-juzztyn-motion-graphics.git
+git clone https://github.com/kylejuzztyn/kyle-juzztyn-motion-graphics.git
 # Claude Code / agent skills:
 cp -r kyle-juzztyn-motion-graphics ~/.claude/skills/
 ```
 
-Atau muat turun ZIP dari halaman Releases dan ekstrak ke folder skills anda.
+Atau muat turun ZIP melalui butang hijau **Code → Download ZIP** di halaman repo ini dan ekstrak ke folder skills anda.
 Ejen membaca `SKILL.md` dan mengikuti workflow di dalamnya. Tiada kod yang
 dijalankan secara automatik semasa install.
 
