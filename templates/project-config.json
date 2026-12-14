@@ -1,0 +1,45 @@
+{
+  "name": "Brunei Explainer",
+  "format": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "preset": "editorial-explainer",
+  "language": "ms-BN",
+  "brand": {
+    "colours": [
+      "#1d4ed8",
+      "#6b7280",
+      "#c4a484",
+      "#7d8c6f"
+    ],
+    "displayFont": "Bebas Neue",
+    "bodyFont": "Poppins",
+    "logo": "assets/logo.png"
+  },
+  "automation": "full",
+  "approval": "ai-director+human",
+  "renderEngine": "remotion",
+  "outputs": [
+    "mp4",
+    "source-project"
+  ],
+  "formats": {
+    "9:16": [
+      1080,
+      1920
+    ],
+    "16:9": [
+      1920,
+      1080
+    ],
+    "1:1": [
+      1080,
+      1080
+    ],
+    "4:5": [
+      1080,
+      1350
+    ]
+  }
+}

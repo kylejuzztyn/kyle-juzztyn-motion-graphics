@@ -1,0 +1,31 @@
+{
+  "project": "Brunei Explainer",
+  "duration": 60,
+  "approval": "pending",
+  "scenes": [
+    {
+      "id": "s1-hook",
+      "start": 0,
+      "end": 5,
+      "shot": "close-up kinetic title",
+      "visual": "animated title",
+      "narration": "Hook line"
+    },
+    {
+      "id": "s2-steps",
+      "start": 5,
+      "end": 45,
+      "shot": "medium, numbered steps",
+      "visual": "infographic steps",
+      "narration": "Three points"
+    },
+    {
+      "id": "s3-outro",
+      "start": 45,
+      "end": 60,
+      "shot": "logo end card",
+      "visual": "branded outro",
+      "narration": "Closing + CTA"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "project": "Brunei Explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 60,
+  "scenes": [
+    {
+      "id": "s1-hook",
+      "start": 0,
+      "end": 5,
+      "transitionIn": "cut",
+      "layers": [
+        {
+          "id": "title",
+          "type": "text",
+          "start": 0.2,
+          "end": 5,
+          "z": 10,
+          "props": {
+            "text": "APA HABAR KITA?",
+            "animation": "kinetic-scale"
+          }
+        },
+        {
+          "id": "vo",
+          "type": "audio",
+          "start": 0,
+          "end": 60,
+          "z": 0,
+          "props": {
+            "src": "assets/voiceover.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2-steps",
+      "start": 5,
+      "end": 45,
+      "transitionIn": "whip-pan",
+      "layers": [
+        {
+          "id": "steps",
+          "type": "chart",
+          "start": 5,
+          "end": 45,
+          "z": 5,
+          "props": {
+            "kind": "numbered-steps",
+            "items": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3-outro",
+      "start": 45,
+      "end": 60,
+      "transitionIn": "shape-wipe",
+      "layers": [
+        {
+          "id": "logo",
+          "type": "image",
+          "start": 45,
+          "end": 60,
+          "z": 10,
+          "props": {
+            "src": "assets/logo.png",
+            "cta": "Kyle Juzztyn"
+          }
+        }
+      ]
+    }
+  ]
+}

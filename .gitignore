@@ -1,0 +1,25 @@
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*
+*secret*
+
+# Dependencies
+node_modules/
+
+# Render output
+out/
+renders/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
